@@ -1,20 +1,36 @@
-<<<<<<< HEAD
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# TolaKalah
 
-Currently, two official plugins are available:
+## Nama Anggota
+- Fariq Faqy Rozzaqy
+- Rizka Mufida
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Asal Instansi
+- Universitas Diponegoro
 
-## React Compiler
+## Judul Website
+TolaKalah - Website Edukasi Pengelolaan Sampah
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deskripsi Website
+TolaKalah adalah sebuah website edukasi yang bertujuan untuk meningkatkan kesadaran masyarakat mengenai pengelolaan sampah yang baik dan benar. Website ini menyediakan informasi, artikel, dan visualisasi data terkait pengelolaan limbah, serta fitur interaktif untuk membantu pengguna memahami pentingnya pemilahan dan pengolahan sampah.
 
-## Expanding the ESLint configuration
+## Cara Instalasi & Menjalankan Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# webdesign_TolaKalah_technoversary25
->>>>>>> cae780cc4b093569de92ff8962d12853b844393a
+1. **Clone repository**
+	```bash
+	git clone <repository-url>
+	cd project-folder
+	```
+2. **Install dependencies**
+	```bash
+	npm install
+	```
+3. **Jalankan project**
+	```bash
+	npm run dev
+	```
+4. Buka browser dan akses `http://localhost:5173` untuk melihat website.
+
+---
+
+Untuk pertanyaan lebih lanjut, silakan hubungi anggota tim kami melalui kontak yang tersedia di website.
